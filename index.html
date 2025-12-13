@@ -1,23 +1,27 @@
-
 <!DOCTYPE html>
 <html>
 <head>
     <title>Toko Bunga Cantik</title>
     <style>
+      * {
+        scroll-behavior: smooth;
+      }
         body {
             font-family: "Poppins", sans-serif;
             background-color: #fff8f8;
             margin: 0;
             padding: 0;
-            background-image:linear-gradient(to top,rgba(255, 164, 244, 0.904), rgba(255, 255, 255, 0.379)),url('https://cnc-magazine.oramiland.com/parenting/images/Begini_Cara_Menanam_Bunga_Mawar_u.width-800.format-webp_qgaSpkI.webp');
+            background-image:linear-gradient(to top,rgba(255, 164, 244, 0.904), rgba(255, 255, 255, 0.9));
         }
         header {
-            background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDa5ZcI26_4t1k38TCj41T5RFGIh2JtfB98Q&s') center repeat;
+            background-image:linear-gradient(to bottom,rgba(221, 143, 208, 0.801),rgba(255, 176, 243, 0)),url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDa5ZcI26_4t1k38TCj41T5RFGIh2JtfB98Q&s');
             color: white;
             text-align: center;
             padding: 20px 0;
             box-shadow: 3px 3px 10px black;
             margin-top: 3%;
+            text-shadow: 15px 15px 15px black;
+            background-size: contain;
         }
 
         nav {
@@ -62,15 +66,41 @@
             margin-top: 5%;
         }
         .judul{
+          display: flex;
+          align-items: center;
+          gap: 20px;
             text-align: center;
-            margin-top: 5%;
+            justify-content: center;
+            margin-top: 20%;
              background-color: rgb(255, 198, 243);
              padding: 15px 30px;
              border-radius: 20px;
-             margin-left: 20px;
-             margin-right: 20px;
              box-shadow: 3px 3px 10px black;
-             margin-bottom: 10%;
+             margin-bottom: 15%;
+             margin: 0 auto;
+             padding: 70px;
+             width: 70%;
+        }
+        .gambar img{
+          width: 150%;
+          height: 250px;
+          margin-right: 20%;
+          padding: 0%;
+          border-radius: 5%;
+          size: 15%;
+          box-shadow: 15px 15px 15px rgb(206, 54, 152);
+        }
+        .text-content{
+          gap: 0px;
+          width: 400px;
+          text-align: left;
+          margin-left:15%;
+        }
+        h3{
+          margin-top: 40px;
+          font-size: 30px;
+          margin-bottom: 50px;
+
         }
         #Beranda{
           background:linear-gradient(to top,rgba(255, 255, 255, 0.989),rgba(255, 164, 244, 0.904))
@@ -105,10 +135,10 @@
             background-image: linear-gradient(to right,#ffb6d9,white);
             padding: 25px;
             border-radius: 25px;
-            width: 40%;
+            width: 40%;                                     
             height: 50%;
             margin-left: 28%;
-            margin-top: 10%;
+            margin-top: 2%;
             
         }
         h2{
@@ -156,7 +186,7 @@
           padding: 15px 30px;
           border-radius: 20px;
           margin-left: 40%;
-          margin-top: 10%;
+          margin-top: 2%;
           color: black;
           box-shadow: 3px 3px 10px black;
           height: 20%;
@@ -171,7 +201,7 @@
       border-collapse: collapse;
       width: 60%;
       background-color: #ffccdd;
-      margin-top: 10%;
+      margin-top: 5%;
     }
 
     table, th, td {
@@ -188,7 +218,7 @@
           padding: 15px 30px;
           border-radius: 20px;
           margin-left: 40%;
-          margin-top: 10%;
+          margin-top: 2%;
           color: black;
           box-shadow: 3px 3px 10px black;
     }
@@ -210,7 +240,7 @@
        box-shadow: 3px 3px 10px black;
     }
     section {
-      padding: 2px 1px;
+      padding: 40px 20px;
     }
                                                                                              
     </style>
@@ -219,7 +249,7 @@
 
     <header>
         <h1>🌸 Toko Bunga Cantik 🌸</h1>
-        <p>Bunga segar untuk setiap momen istimewa!</p>
+        <h4>Bunga segar untuk setiap momen istimewa!</h4>
     </header>
 
     <nav>
@@ -231,11 +261,16 @@
     </nav>
      <section id="Beranda">
     <div class="judul">
-         <h2>SELAMAT DATANG DITOKO BUNGA 🌸</h2>
-         <ul>Selamat datang di Toko Bunga Cantik, tempat terbaik untuk menemukan bunga segar dengan warna dan aroma yang menenangkan hati.
-            Kami menyediakan berbagai jenis bunga dari mawar merah romantis, lili elegan, hingga tulip yang menawan — semuanya dirangkai dengan cinta 💖</ul>
+      <div class="gambar">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHAXuAbfcfNHvtyVFYob_4SAnjab_AUumqKA&s">
+        </div>
+      <div class="text-content">
+      <h3><i>BUNGA FRESH INDAH🌸</i></h3>
+         <p>Selamat datang di Toko Bunga Cantik, tempat terbaik untuk menemukan bunga segar dengan warna dan aroma yang menenangkan hati.
+           Kami menyediakan berbagai jenis bunga yang menawan semuanya dirangkai dengan cinta 💖</p>
          </div>
-     </section>
+          </div>
+          </section>
      <section id="Produk">
     <h2>Koleksi Bunga</h2>
     <div class="poto">
@@ -256,7 +291,7 @@
       </div>
       <div class="item">
         <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUSExMWFRUXGRoXGRgYGRkbGhgeHR8XHh0cHRoaHyogGx0lGx0YITEhJSkrLi4uGiA2ODMsNyotLisBCgoKDg0OGhAQGzImICYtLy03Mi03LTUvMjIvLTUtKy0vNS0tLS0tLS8vLS0tLS0tLS0rLS0tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAABQYDBAcCAQj/xABDEAACAQIEBAQDBQYDBgcBAAABAhEAAwQSITEFEyJBBlFhcTKBkSNCobHBBxRSYnLRkuHwJDNjgqKyU1Rzg5PC0kP/xAAZAQEAAwEBAAAAAAAAAAAAAAAAAQIDBAX/xAArEQACAgIBAgQGAgMAAAAAAAAAAQIRAyESMUEEIlHwEzKBkbHRYXFSocH/2gAMAwEAAhEDEQA/AO40pSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSvF+8qKWYhVGpJMAV7oBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFK17ONRgSGEBzb106gYI17zWxUtNdQKUrXx2MS0hdzAAJ9TAJgDuYB09KJX0BsVW8X4l/wBqtWLWV1LdbKwIAI0mNiD8tRr2qQ4Xx21fdkSelVaSIBnUge0gH1Nc68dYmycXN3PbywpVWQrcnqDLAkkiN/LYRNdXh8NzcZrsaQjumdWN1ZiROmk+e1Ll0KJYgAa61x7C8btG9btid89tgmUNEqV6zroFJM7yNDrUxd4j+8WxZvg89bjm0QdUI2DEjUNKyD90iDtV34PdJ2T8I6OmJQ6hgQADv2IkH5jWvKYy2TlDrMlYkTI3HuKonhXBqFuI7utw4cowYArb1KjKd5AG3pWv4D4XjP3jNiGCrazKVXLDtIIIjcZdQd4I2rOWGEU3ZDglezpLMACSYA1JPaq1e8VhLrIyRlbLAYfxEZtdSCAIA9fQ1pftD8TnCWnGRWDIhUNtcBfLeUHzCFPbNOu1cq8LWHdy1y8wtasFVgLlzLIEZtttzHxD5X8NhjL59++pMIJ7ZdfEv7RLdxv3bIwRlUHNuWLAjSJ+EA/81WzwfxDG3cxxNnImmVsy+WwUSSP5id+1c28HcKttdR8fbAbKcgDGRDN0sUbMWy5DrIM6wdK67iuKWMOFSVXQFU+GQSBpPqfzqMsKqCj7/ZM6WkiTrXxONt2/jdV3OpjaoziHHwAwsrzH6Sg2Dy0MAfMLJiqnxVb3EYe0HR7ZKvaJQFlz/wAx0IE+8CsIwXNRnorHG3tnRLN1WUMpkHUGvdavDMPy7SIBlyqBBIJEeo0NVrxf4m5JyoYdZzAkCUZNHGo++Qo7yDpSOPnPjEqlbpFvpUP4Xxz3bCvcYFm1ABBOXYEx5mamKpODhJxZDVOhSlKqQKUpQClKUApSlAKi/EOHd0UIjsQwYFHCMpEwRm6WHYgkb+dSlKmLp2EULBcUW2puuwuPme4LQiEuGM5MTJHVlH9Q31F5sXcyqw7gH61XMR4PwaXTiTNvWYzgWwSRrB2kx33rPjfESW7bhQBctPbRkI2VmVcygbrBkEbaTWsqk6ivqzR1LoWCozxJgrd7D3LdwhQwgMSog/dhnVgpJgTB30r1x3HC1hrl7PlCrmzBc3cdu4O3saguD+J7OMBtYhLYW5ICPBBK7owbSdJg/pUQxya5rsVUX1Kt4Pe7hbt03xyl5mV2hXdyPhQlZkmRr/lVd/aXgEsYw8lZQhZHTltzJIESUHowEfSpDj3DLeCcvzEyuDcw9pM5TWVJFxtCAvbsSvYioiwb+KsMxgFol4WDrE5QZUyOotGzb7H0IX812/f4N1vZ74Xw3lJZuXszWrjBmU3IGwObpEEkEHcGUgnQ1g4txUXMULlq4UuAZEIj0BzDuIIPp9K17FvFi2lm5aNtEYkq+qNGmhAMAn7p9Ox0iiFDBspBkaiDA2O2o/tvTGnuTVFjo+A4i6NdZ+s5grG3LfaHvMfDGs/mTWnxbjmNS5Y5agogZVvAoApctJZSdOkQCdNO21Rd0vK8tSDd6vtScr7EKMu5AAE7CYr5hMbfFoq6AC9cgjcgoQxBXttv6GtccU4r3/H4DRtNbw2LsqLrFiHUzbdhlzGMtyCN1M541y6aVBYbDH98Ae2XTKEIttpGhUPlPSNiQO8bzWomKy3Lzo6gqpHLmVfWDB0npJMR9015OOZ2UjMWk51VVW3GgGYwF7fePbvNYxTeZ29e9E6OgJcW2bguOzLlCodCyzIyeeYAjq7hRuZrxxC413E27ru7LlKGY0A0lQdP4pn9aq1+9zEW8pK66qvdtUyt3iTJ32NWbB3pZi4Z7aiQYCiFABG+/wARjYxWsaU3Sv8AkmiQx2DxIt8zD3zzZTKoGpHUCBBgA77/AHa6Nw/DlVUuFNyAGZRE/M61xLwl4nDXmsKGRJblAkMygzqxzanMSYM+/er7Z8UXMjgZ7kEoYBLK0wAPXXc+hrLxGCWWnEynFvoWXj3iGxhApvMRmIAABO5A32G86+Rqi8b8FXHvNdScRanpRrhGkmBoQxRWJAjcL8z747fTiCQTFxc3KaBIYadQ8p79gajrK4mwbuIxGIBuXAFm1MAKQFUCAIUsDptLHeso+GlGldERi0dFspawOGDFESMgfIIBJIXfciT3qWtPmUNBEgGDuJ8659iMSj4e4Gc3LRlhBILQxadNQc4kf20q0+GMAiILitcYsPvk94PkJ171llxcYtye7+/6KSjStk3SlK5TMUpSgFKUoBSlKAVG8d4zbw1tnYgtBKWwRmuEdlG57TG1SVR/GuE28Rby3LaORJTNPSfOVIYfIirRq99CVV7Kjwfx1avsbOKUDOvwEaQTBGujL/Yg1JL4MsLd56s90rEW3YMuUEwoJ107ZidtagL/AIBayj4h7qO1tc6py9Bl1IzkloidK9cG4ncd7t+3mRhYKhYN1WZQ+QKAZaS0wNTl961zcG/K6T/JtSq4lr8SE4jD3LFl1F11BUMB1CddD30IPcVxjH4t8MSl4KWMhWttInXcjpOsbbbbaVYeGDiJxtm86uqi4rO1y2y5MxysDIAgqSB8torb/aD4Rwym4Va/aa4xvB2CvYa4SSUknMrHU66bRsa2wZFB8Fv9heXRD8Q8Vc7ApZZlKZEW2qsFuI6ShBkQ4dNfQk+1Vfg+Iecgc2jc6FYgKpEQZAGrZgTP+VXb9mvEMEl1MJcsIWuf7u46qxzADp1WVmGPvpVD49zbWIv2XtOjBjmV8xVQT0Q+zTplfSfwrpUlF8aruWTp0WR7Bul0J61VbbspOtuCTt7NGk9Q84EpxDg9h7U2bkHlN1EAkuo6SYgLEbQPzql2b2qFbnWMqudYf4oiDIMdMnuF01q7YDCM1zMjCGhijakdm3Guw1J/zvj45YttFihNjrrhGuXIu2viBOoIJOoG2kDTsAak7fFy7ZScua7znbQDYgDy1OtefGNs/vV5QQA7BtBGqhVO+hHS+vrWlwThy3IuG6UtyF6TJkAgjsFkjcnz0qi5clGD0gme+JWcNdv3bn+6PLJKgE8xmLanq0IGXSerXyAMncxeW2zGOUchKoSACI/A+XbXzkRXEuFtaOdrgZCuZmQjuSupJkzC9juaxKEWwGglLim3Lbqx6hqNJgDy+GtY1Ft1sExwyxFz7JVhkYkH4cx+FjHl3HkPavvijGPashudn6gjC2IQAg6mBK6iNSZnSsuJJGDd0uMjBLeVemCSeoz3lNY0ggz5Cs8FxMWXtXAWQsrEaTqCBE7dvnWSXFttU33/AGG+yLNwi/ol1reW4QeY91TqPukaSAO7SN/lVo4ZluLdVXAIuSWBPVEFj7H33GgFc+birNNsggFeka5VABEqNgPbyqwcMy2raz1MUjL1ZDmyknN3YjL7A+VaPPC1BkolcDcKXXi23KCsVJuAkrEzlmM05iM2ozAVo3uJF3aATaLBgHYyZ7TJ1J/CtyzYR1BtMLdy5zEgmQD1EGYJMSBrvpvWPBcOCXimYPetqQEI09OrSJ017AjzmmeTflSBLcLYsbVlQ1u85zKFJXIokgidImAJ3iuqYdSEUMSSAASYkmNzGlQPhTBoba3HCve0zMVHSYnKp10ExINSPG+LJhkV3gKzhST20JJ+gNcGeXKSxxXQwm+TokaVVcX4pfnJbw9o3eZlyE9KxEs0+xA/1raRXPKDjVmbi11PtKUqhApSlAKUpQClKUBjxFhbisjqGVhBVhII8iDWC1wyytvkraRbf8KgKPcRsfXetulO1ArHHOMHCIbThcQXU8tXcKzjYq8gyI+9EbAxMnj/AI44499hYZ7htwrW0cjMhiIDR1w2kzJGu+ldU/abwa7esC7YAa5aJJBkykHNlXXr2gjXffauFcTlBmureBDQFcQy6Ts66jUR6Cujw8OK5LZtBKrJLwTeGHuJiiCLq5svMEp1dLMPJgNRMjrrLxnxTdv3muXSHUqBqolcpDACBqA4LAbddRlrir3CxKFoWMu+pmDA8tZ07CtDG4cqv2oAfMVBUyCD1adhpB+XYiuu1D5fqy/TZs3rSXrjC3JLiXUR82BneFDe49asfCMa9m21xj8ByjqLHYAyMxJEEkEz89q58MRctEMDvpIg7SB5gn0NWbhnH7SKGv22IuAhsoHxAag6iJEEH+1U+Ljt3HqIyVkt41wy8u7iIBbk2kViB0fanMVPZjnynaJOtQvh3GBAFKZgyAEEDU7rudw2orN404lfu5cPatfYgW3ziCboYBl100BOw7gE1X+C4t1ZTEqWVSdsrEnKdT5jWapLOuXKCI5LkX0nm2DZIPTL3XPSSToqK39UE9vQzUFw3FWcgTPmtg84yCMuUexGxOv51ucbvM9tcLaDpcdxcuOSFRQS1tVJWSPtJEeYHvXrA+DGt3WstdAF/DjK+WdipdSu4IIZDPbz2opTyQXG/wCy7e9GtxbxHh72lpWYsdZ0EZSoAB1JBAbT18wK0MO6qi3FtKCxIBnsR3GsQVby71H4vhVzDYjIyjRtGHwMBoSrEANGx9ZFWfg+HW+BhzbCjmSzgSYJZtRMEdQGnatVeSDjLqVts1cIhPRGfPoI1K99/wCGJqyYTiuHQohi2Y0LITO53Iy6n3isB8I2kb7N+pni2sSokmHHVJWF1HoPM16x5CXDZvpafOMqnWQRlhjDGJBBHfUVHw8sJcupdPRj4HiHZi7hQ2ZzCL8ER0QPpPeJE9rTwnChr7KUy5j9owbqbYaaaLopjvppoBWhhsBcIFqwATIzOASwgmVUaAajczNdC4Hh0tqrFGN86BGAB07kxoonVj7amAcoZ4RTkm7Ik6Rm4yhwmGuXLC5niBO507aamdY9KgsNYvcQwNwXlPM3XUCCuwVd5OoJbzG8VcrdkLNy4wLRqx0VR5KOw9dz37RVsNxjA27969hrbPccQ2QmHZWjQE5ddTmHl9cI8sl37+pjF/c1uCeC7k2mvsDbVSYDXA5JiAw0iBvB8vKr3athQFGwEDUnb1NYcBfL21YhQxAzBWDBT5ZhvWxTJklLUuxSUm+opSlZFRSlKAUpSgFKUoDV4nxG3h7TXrrZbaxmaGaJIGygmJI9qhuB+NcHiR03kVi/LVSwlzqVK+YYAkd+29S/F7F25aZLNxbbtoGdOYAJ16JAOk76e9ci8U+B72HNy6A+JLt0LatkGSJZmKCLIBJjLM6aCtYKLVdy8Umdc4PxO3ibNu/anJcUOsiDB8x27/SuL/tqtlcbDMMt5FZTlPRHTBiAwkTMyMx7RU5+yPEYi0+XFG4ttra2sObgIHSztkDEQx6zEmdIHlU9xrivDuI4dOdddLfOKOuYW3tsCV+0Q6jqyjaftF2mpi+Mnx/oLys4zxHA2ERXw95jeCLzVK5YYiS1shoKDQaiDIMntGcq8QjOsiWldo6WU6HzEn51cMYmFu22vcP5iJZU5ubBbK0FXB1lQekg/CYncVWJuYlTzbwLDYKYAjuQNG+VarI6VdjZEPjcYHAtpbI7qddzuD/r0rPwBS+dLll7gcBSQPhjZgMpIYaw3qRrNecVcVFAS4zgtmK5SoBGuhKgjXy86828SyMtzDkjzJjL55SvfQeXeil5vUqdD4bwhGCWQGuZbS8t3CyVBMAiCNJuD2K99qfgOCgrcRVLMHJBJJJAaVnsQYg6efpUxgfEV3EYfEqMtu7bVXV0lc1vOnN0LGCF3M66+s1HAY+4Ev3FuOtzNahwxDAEv332rOfiFdKPTX3DlH0Og4liLRxBBgLbJRlkQjZ4BJmcxkd576CNjwri1ukM2JlbZcnMYyl8uhY6iSAPp3qu3uK3cUljOzdaXDlEZWZGglgBDHTMJ21res8GNnDvYChmPKuFuqC5Y9JGupBHppsIrSObJkScdbZdO+g8UYqwsDMLzWRlLAmAOqZg5czMST3AUTuK0+G33CFrSFc2oXQ7bDz07R3qJx+EyMVZlMmWA7Hcj1iFre8Otdt31BJM6R2YFhGnnrI+dFKXNyfb0/oiLdlp8OYy4L/KchgqrlMGWAk6nsM0j5nvWLG4Q3MS+V2OV8pzAiAsSu0kBgY8wRUpxDiC2kZEslTbGXO+luTrMjV41MecyK8WcI5tM+HuwbdyIC7tvklgdtTp6zV5+Km0q132aaLBwThrXL9q5akMkmCOlf5oEdMGBInfzMXbil792w9y6Ou5G53Zuw9ANYA219aoXhTj923iXzzDkZwwaIECVAG/xe8geVdCxWC/ebZW6GW2dlBhj6sf/r9Z2HN4hSjLdephk67Ktx3xNcvYe9yFgEZApWXaYznfKoyyNR852jfB3hu9zLl3MqyR0NaJQDukM2n4dttKu/A+BphldFHQxJgmQZ81I0Maev4CWqY5nFUkQ5pKonizaVQFVQoGwAgD5CvdKViZClKUApSlAKUpQClKUApSlAa3EcBbv22tXUDowgqf08j6ivz9x7wfdTGlBYuKLjZypfnMUD63OkAvA1Kwd/p+iqxJh1Ds4UZmABbuQJgT5CTp6mpTqyylRQOD+EcBgcM1u5fDpi7ht2r8QyrdQAWxcErlOU6mFYlQQdK5n4g4H+64h8PcbKEJysOlnUnpY6wwPpqPwrqX7R3VLVyyuFv3lvKTctpbJtNruHE8q8D1BgpEjqGoYVjwnwY3sDeuY5WuvavfaK4YXOQbVkEj72ZQDcBGpKuPvmdYy47fcvGTW2cxxvDLrkjlk6yrKdWA8wdiQKzPZw1vots4cgnI86E6e09qs/izgH7pdbDJcbIRmRiQM6EadS9xqCNjv5mqjheCXGCsWBZG0zD4hodDrOxq0ZOfya/JdO+hi8M4uMVbZ9EY8lh5pcBtkR7kE+1YuH8JbNessSCpKlgOkG2WGs6xMbdp9JsFzgNtFe7cICsAVAmZnqCwdyR56SfKa07nEHTFrdSCMRaS5lbUSRBHvmRtfWscjhHKm9+v09/6KNJPZkwtgi1YhSrW711JBbTMqNKlT6MQRsfnW74x4xftqVt3HAa7dQkQOm0EVtYmSzHXfetrglrDYoWz12jcvAZSMw5iiGAIGxQ7mNqxeLMRZu3Et20yqivcZjuFIzQRMS0qx8sqjzrKcsV6e02/uHSWmQXDVMpaChjAldB6/mRV14Tgeay6ZbqAghQSEBjVmGmYjYab1CeA7P7wbrNlBTMVLDpUtqJ9u8dhU7ewNonD2rNwXQBmuACDd00LGIE6KBP3tgAKTzKGPUtrt/wvGSjGyQ4lw9jhgCT/AL1SAPiZ9hIbUjvproNKz8Eu27WS0jAZByifiIJYcx07sT0iR/L2XXQPC+aRe5otlQ3KiS1xOqWgAlc7BmB0Gw0jWz+G+E5rttcRaTVYKFmVkB10QCWJ0zGQNu0k7fHj4nHxa2t+/eyW1JWSvE+C4u6VNoWrdsjvJcTrmYqIzHbSQJgQJJt+CtFLaIYlVUHKIEgCYHYelZlUAQNAK+1W/LxMHK1QpSlQVFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBUXxbDspGItLmuKMroP8A+tuZK/1CSyz3JGgYmpSseJchGKiWCkgeZjSgRxD9oRtG0lpWk2COWR/5S7Bs3f6bV0ix6TJ3qhJxK4nUPiU9S9jG59NNR7Gpfj3HMWLj8y0lwsmItnKCOm+vXAA2FzLdHk2f+LSpvjGX4gc+UA6HUj1+Z/xfKsn1tGssc4PaLpg8QcQQtxpcHOR2KxkeJ1AAZXGu2naqvjWK2bTn4rF67ab5kXAPlDitThfGeUyON0Mx5jVSPmhj5VK8Yyk4kKZS8iYhD6rGf5lSx+dczi4z377P82ZttvZP+FbWU2z/AOHib935LZcj81qJ4nfHNxJ/4V1B7Jmt/wD5rZ8I8QAQs3YPP/O1pP8AtD1FeHbwuXczjNCF3A+8c5cr82AHzrNXcm+xBasFYGF4c6HR7iObnn1KMwHsron/ALh8q3+B2CELGFZxlnfIO/vABH9Vta0sTYu3VhUe4SVUlVYqSG5jtoIhrkg+gWrFw/hGILLmtlLVv4c+hcjQEqDmAkZ4Ma5ToRWFOf5Lwxym6SLn4M8PKg5zLExlB1OkQT9AfcTrAJuGUTMa7TWDh7E20JABjsIHyHativVxQUIpIq1ToUpStCBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFaHHOKphrLXrmoA0A3Y66Ct+qJ+1U3OVbgfZyZlZAaNJO4EFv8AUVDdKzTFDnNROdcVxNq5LoRuwIO8iAR5Gqxfdd9J1n86z8QwqMeq2T2DWjp69Jgb+Y7VMeHPCWHcgq9zmjUJcAAncAiIM/p71yuup7sXJKiFPDCRme2Mp2YjpMGDB7iam+E4DDwAbNtomAygxO4GsQdat54laaytllz5EyvbEA7gdyAsTt7Vo4vwtZt2xdsrfdASXXMouWxG8EdQ03E/TWqbl0LeVfMjzw7heFUD/Z7EHQzbUTExp/eprB2bCDosWl0iVtp2/CqtbxhUzbwl8qTClmAn2GYEz7d+1TWBvXyNMNbBJ1zPOWO5GpAAnQa/pnUjTjjrSLHbx06A+mn9jWRyRudN9a1MLnMDmoo9P07msqYizvnDkmJGuvpUqzJpJ6RbOCYnPb2gqYqQqN4EBkJAjXX6CpKu+Hyqzws1fEdClKVYyFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAVVfEmLuYm42Aw8A5c164dkB2UfzN+A+otVQnALahsU0Qxvvm84EZZ9ImPeqy9DTG6uXocP434RxFi432ROujI0D3Had+9bXAeOth2/2osVbz12GhB0ynfqJiu0YFpNwnYsd/ITXCPEviO6MZdKNCG6wykAiJI2O23aspYzuh41P5lsu+P4XaxI59m4bTMJzqJzDzYERrp7/jTg9i/h4HMN2BuemNvhMyPbUaVRLfFMU69CqzCBmyz9YPT28hvUti8HcVQ968LCnsxUyfIfeYx5TWLi/U7IZYST0WnF8GS8WfDXeReClmRk6MxjqIghfdTG+lR7eG8XdsKy4xUYEq0KMrQd5EQdNx6es1u1xi2EPJv38+sO8kzMHpB29gSJE71PYTxLZsW1s5musFVnJBUdUAEaRJOkD51an6Gbyx/wAtEtw/wyFthbxF65JOeOx7R2HlUhgbBnXoVdgUj0Go3qND2WbICVJUP6RJHY7iK3MRhsRaBOa4F9Ov5xvVHBmizxlpMsmBuso6GPzBP6H6VK4XicwGie8dvcGqtwzjuJUFktrfAEsqaOPXKdT8gfet9fGuHKTdtsrd0gMfbtW8OmmcOeNt+W/6LWrA6jWvtRHhu4zoXNvlqxlE7qPlp9P0qXrZO0cM48XQpSlSVFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBULxXAXVZr2HYSwh7bfC8aAz2YCpqseIPSahqy0ZNFYw+Mu5GDWSJE5gwI1308vn3rmT8HwBvcxr7XHMvlUEKO7MTpoDP3u3eK6jxO/ks3DMAKTXGOGgm3imA1W0qk+Wa8mnuYj2zVjNPpZdZEnqKNjHeKOU4tYa0lsJ3Ikn5DQfiZ7+cXxq8b+G5vdSGJ6iYkqdWJPxMp30rV4sVNxmQbyZO8Afqa2/CrB8+HPdf+8FfwY2zWOXyx5LtQnlnLqyDwBIUOPituDPcBhH06R/iq5Nwrmhbo0UIUhNCZaUmD5sBUBwvh+YvbIg3Va3r/FGYf9QFXZGNh8LZABCqUYf8QhCAfkU/0KlTSeysXWzNwmwzNYWdTCAjcIxsvH/cvzrrYsg7gVznw2gD4e4QYCrCgakqbgAHvmQfKukj6Vp4eXJMrbIl+EW3ucxQEuqAVYafI+lSOCuLdEsq51MGQCQf0rzhD1n/AF519x6lDzl+78Y/iX+43Hzraq2XUnJcX9DepXm1cDAMDIIkV6qxmKUpQClKUApSlAKUpQClKUApSlAKUpQClKUArBjT0H2P5Gs9avEj0H5/kaAp3inEDkvbnU23c/0rE/VmVf8AmrmGMuPhxicOCCLrhGIJ3tuTI/L5mrtxrCPexiCG5Qi3cicpCZbxBPaTyx8q9cCTDL+/rdVcr3mtqCJMICRlHmCSZHkPKuRybm23ok5VjV0JH9I+sf3rFwPEcvGKToCch9jA/AwflW/dskvlywJU6/wwTP8A1A/StZUVjaIEMGIY9oZpX6S1WdODsnsXB8HGMQ7KSbzemkt8g01u+IAM5ursWs3h85Rv+oLWHjbxhuaPiI5J9nMz+FwfOs9tBdw1vXZXtEnzWHT8VavN5uoy+hUn+BgBh/LdYD0zH8hlq/hpAPmAa534fRoYsNWBYD1AH58tv8VXhLogMuxAzL2BPceXqP8AR7/DS217/kkz4b4/rW+a0rbDMK3a7CCMwR5T8k/CZNv2/h+Wv4VJ1rY/C8xdDlYEMp8iP0O1esPiM2hGVhuP7HuKqtaLy82zPSlKsUFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBWrxJCbZgwRrMT76d9J0rapQFaxeBZrNzLc+I5zlUA5pGsyRsAInaqDxvAizYuNOZzGpBGUuQG1B1MzvNdI47avIvMsJzI3QHK8fyt3/AKT8vKqT++JiJXLdUg6qyjQgzBE7ggbisMkExddSnpgiFl9ypMnZRCgD3H6CtLA8IzMqHQzOXuT5H5frVz4jgLhyy7DK2YEpHyOkEehrxZxqK5JuYefWQR+NZ8KsupRs+4i3a/d+Vq4I5ZjWHUqyz7MPxrT4ahS3fVxEPzVGukGTv/KW+tb+Gu2UNw82yFds8SND3IlvOsl/jGFJlsRZmCNCNjMiAT2rBeG8rRD4m/wnMttSglxMTrPxR9dp9a3+GOxQEA6dJB0juAZ20IqEwXiGymljmORpKK22kCWAFS/CUv4ltQwHcsSY9+01vix8WmRKVk3wC07XDcdg2UQAuqifXuasNYsLhwihV2H4+tZa6kQKx3rIYQfqNx7VkpUg0hddDDgsv8Q7e43rbRgQCNQda9UFQkWbsUpSpKilKUApSlAKUpQClKUApSlAKUpQClKUArXxGBtuczKMw+8NG9pGselbFKAjsZwhLi5Whh/MqN+Yqs4r9m+Hczlsf/AP0cVd6VDimKKHb/ZnYGkWI/8AQ/vcNSGF8C2U2yD+m1bB+pBq2UqOCBF4TgFlOxf+syP8IhfwqTVQBAEDyFfaVKSXQClKVIFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKA//Z" >
-         <p><strong>BUNGA LAVENDER</strong></p>
+        <p><strong>BUNGA LAVENDER</strong></p>
         <p><strong>RP.90.000,00</strong></p>
       </div>
       <div class="item">
@@ -384,6 +419,7 @@
 
       var harga = 0;
 
+
       if (bunga === "MW") {
         harga = 110.000;
       } else if (bunga === "TP") {
@@ -400,6 +436,7 @@
         harga = 180.000;
       }else if (bunga === "KR"){
         harga = 175.000;
+        
       }
 
       var total = harga * jumlah;
